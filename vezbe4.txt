@@ -1,0 +1,27 @@
+VEZBE 4
+
+Zadatak 3:
+
+Prva klasa ekvivalencije:
+
+Njen ulaz je [0-1500]
+Njen predstavnik 750
+Njen izlaz je 195
+
+Druga klasa ekvivalencije:
+
+Njen ulaz je [1500.01-5000]
+Njen predstavnik 3250
+Njen izlaz je 295
+
+Treca klasa ekvivalencije:
+
+Njen ulaz je [5000.01 - nadalje]
+Njen predstavnik 10000
+Njen izlaz je 0
+
+
+Nevalidna klasa ekvivalencije:
+
+unesena neka tekstualna vrednost - primer: porudzbina jedan
+negativan broj - primer: -234
